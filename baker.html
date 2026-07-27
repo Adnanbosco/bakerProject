@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    * {
+      border: 0;
+      margin: 0;
+      list-style: none;
+      box-sizing: border-box;
+      padding: 0;
+      text-decoration: none;
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .container {
+      margin: 0 auto;
+      width: 100%;
+      padding: 0px 10px;
+      max-width: 1140px;
+    }
+    .outerWrapperFooter-1 {
+      background-color: #f4f5f8;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+      width: 100%;
+      color: #777777;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 h2 {
+      padding-bottom: 20px;
+      font-size: 17px;
+      color: #444444;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .one p {
+      font-weight: bold;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .one .w p {
+      padding-bottom: 10px;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .one .q {
+      padding-left: 4px;
+      /* border: 1px solid ; */
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .one .w {
+      padding-bottom: 34px;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 p a {
+      font-weight: normal;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 a {
+      display: flex;
+      font-size: 14px;
+      padding-bottom: 10px;
+      /* color: #777777; */
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 div {
+      padding: 0px 10px;
+      margin: 60px 0px;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .one {
+      width: 22%;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .one p {
+      display: flex;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .one .logo {
+      font-size: 28px;
+      padding-bottom: 10px;
+      font-weight: 500;
+      color: #444444;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .two {
+      width: 20%;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .two a {
+      padding-bottom: 20px;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .three {
+      width: 23%;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .three a {
+      padding-bottom: 20px;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .four {
+      width: 35%;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .four p {
+      padding-bottom: 30px;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .four .q {
+      background-color: white;
+      display: flex;
+      justify-content: right;
+      border: 1px solid #e1e4ec;
+      align-items: center;
+      border-radius: 30px;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .four .q input {
+      outline-color: #ffc107;
+      transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+      height: 36px;
+      width: 65%;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .four .q a {
+      padding: 14px 20px;
+      font-size: 16px;
+      /* border: 2px solid red; */
+      background-color: #ffc107;
+      color: white;
+      /* margin-left: 30px; */
+      border-radius: 30px;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .three a:hover {
+      color: #ffc107;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .two a:hover {
+      color: #ffc107;
+    }
+
+    @media screen and (max-width: 700px) {
+      .outerWrapperFooter-1 .innerWrapperFooter-1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .outerWrapperFooter-1 .innerWrapperFooter-1 .four {
+        width: 100%;
+      }
+      .outerWrapperFooter-1 .innerWrapperFooter-1 .one {
+        width: 100%;
+      }
+      .outerWrapperFooter-1 .innerWrapperFooter-1 .two {
+        width: 100%;
+      }
+      .outerWrapperFooter-1 .innerWrapperFooter-1 .three {
+        width: 100%;
+      }
+      .outerWrapperFooter-1 .innerWrapperFooter-1 div {
+        margin: 20px;
+      }
+    }
+    @media screen and (max-width: 1000px) {
+      .outerWrapperFooter-1 .innerWrapperFooter-1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+  <body>
+  </style>
+  <body>
+    <div class="outerWrapperFooter-1">
+      <div class="container">
+        <div class="innerWrapperFooter-1">
+          <div class="one">
+            <a class="logo">Baker</a>
+            <a>A108 Adam Street</a>
+            <a>New York, NY 535022</a>
+            <a class="w">United States</a>
+              <p>phone: <a class="q">+1 5589 55488 55</a></p>
+              <p>Email: <a class="q">info@example.com</a></p>
+          </div>
+            
+              <div class="two">
+                <h2>Useful Links</h2>
+                  <a><img src="./images/f-1.png" alt="img">Home</a>
+                  <a><img src="./images/f-1.png" alt="img">About Us</a>
+                  <a><img src="./images/f-1.png" alt="img">Services</a>
+                  <a><img src="./images/f-1.png" alt="img">Terms of service</a>
+                  <a><img src="./images/f-1.png" alt="img">Privacy policy</a>
+              </div>
+              <div class="three">
+                <h2>Useful Links</h2>
+                  <a><img src="./images/f-1.png" alt="img">Web Design</a>
+                  <a><img src="./images/f-1.png" alt="img">Web Development</a>
+                  <a><img src="./images/f-1.png" alt="img">Product Management</a>
+                  <a><img src="./images/f-1.png" alt="img">Marketing</a>
+                  <a><img src="./images/f-1.png" alt="img">Graphic Design</a>
+              </div>
+            <div class="four">
+              <h2>Join Our Newsletter</h2>
+              <p>Tamen quem nulla quae 
+                legam multos aute sint culpa legam noster magna</p>
+                <span class="q">
+                  <input type="email" width="10px" >
+                  <a href="#">Subscribe </a>
+                </span>
+            </div>
+      </div>
+    </div>
+  </body>
+</html>

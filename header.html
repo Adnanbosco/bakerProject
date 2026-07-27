@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    * {
+      border: 0;
+      margin: 0;
+      list-style: none;
+      box-sizing: border-box;
+      padding: 0;
+      text-decoration: none;
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .container {
+      margin: 0 auto;
+      width: 100%;
+      padding: 0px 10px;
+      max-width: 1140px;
+    }
+    .outerWrapperHeader {
+      background-color: #374055e6;
+    }
+    .outerWrapperHeader .innerWrapperHeader {
+      height: 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .outerWrapperHeader ul {
+      display: flex;
+    }
+    .outerWrapperHeader ul li a:hover {
+      color: #ffc107;
+    }
+    .outerWrapperHeader ul li a {
+      color: white;
+      font-size: 14px;
+      padding: 10px;
+    }
+    .menu {
+      background-color: white;
+      padding: 10px 20px;
+      border: 2px solid gray;
+      border-radius: 20px;
+      display: none;
+    }
+
+    @media screen and (max-width: 1000px) {
+      .innerWrapperHeader {
+        display: flex;
+      }
+      .innerWrapperHeader ul {
+        display: none;
+        position: absolute;
+        top: 70px;
+        right: 10px;
+      }
+      .showMenu ul li a:hover {
+        background-color: rgba(161, 159, 159, 0.267);
+      }
+      .showMenu ul li a {
+        color: gray;
+        display: block;
+      }
+      .showMenu ul {
+        display: flex;
+        max-width: 200px;
+        background-color: white;
+        flex-direction: column;
+      }
+      .menu {
+        display: block;
+      }
+    }
+  </style>
+  <body>
+    <div class="outerWrapperHeader">
+      <div class="container">
+        <div class="innerWrapperHeader">
+          <a href="#" class="logo">
+            <img src="./images/one-day-logo.png" alt="" width="100px" />
+          </a>
+          <button onclick="addClass()" class="menu">Menu</button>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Team</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Drop Down</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function addClass() {
+        document.body.classList.add("showMenu");
+      }
+    </script>
+  </body>
+</html>

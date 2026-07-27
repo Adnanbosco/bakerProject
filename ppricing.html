@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    * {
+      border: 0;
+      margin: 0;
+      list-style: none;
+      box-sizing: border-box;
+      list-style: none;
+      padding: 0;
+      text-decoration: none;
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .container {
+      margin: 0 auto;
+      width: 100%;
+      padding: 0px 10px;
+      max-width: 1140px;
+    }
+    .outerWrapperPricing {
+      background-color: white;
+    }
+    .outerWrapperPricing .innerWrapperPricing {
+      text-align: center;
+    }
+    .outerWrapperPricing .innerWrapperPricing h2 span {
+      border: 3px solid #ffc107;
+      width: 40px;
+      display: inline-block;
+    }
+    .outerWrapperPricing .innerWrapperPricing h2 {
+      padding: 54px 0px 20px 0px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 32px;
+      font-weight: bold;
+      color: #444444;
+    }
+    .outerWrapperPricing .innerWrapperPricing h3 {
+      background: rgb(248, 248, 248);
+      /* background-color: #ffc107; */
+      color: rgb(119, 119, 119);
+      font-weight: 500;
+      font-size: 16px;
+      padding: 20px;
+    }
+    .outerWrapperPricing .innerWrapperPricing p .dolers {
+      /* padding-bottom: 100px; */
+      /* margin-bottom: 20px; */
+      color: #ffc107;
+      /* padding-bottom: 1000%; */
+      top: -15px;
+      left: -3px;
+      position: relative;
+      vertical-align: baseline;
+      font-size: 20px;
+    }
+    .outerWrapperPricing .innerWrapperPricing p .month {
+      color: #aab3c7;
+      font-size: 19px;
+    }
+    .outerWrapperPricing .innerWrapperPricing p .ammount {
+      font-size: 36px;
+      font-weight: bold;
+      color: #ffc107;
+    }
+    .innerWrapperPricing ul li:nth-last-child(3) .content a {
+      background-color: #ffc107;
+      border: 2px solid #ffc107;
+      color: white;
+    }
+    .outerWrapperPricing .innerWrapperPricing ul li:nth-last-child(3) h3 {
+      background-color: #ffc107;
+      color: white;
+    }
+    .outerWrapperPricing .innerWrapperPricing li .heading {
+      /* position: absolute; */
+      /* border-radius: 20px 0px; */
+      margin-bottom: 20px;
+    }
+    .outerWrapperPricing .innerWrapperPricing .content a:hover {
+      background-color: white;
+    }
+    .outerWrapperPricing .innerWrapperPricing li .content {
+      /* border-radius: 20px 0px; */
+      /* position: absolute; */
+      background: rgb(248, 248, 248);
+      margin-top: 20px;
+      padding: 30px;
+    }
+
+    .outerWrapperPricing .innerWrapperPricing .content a {
+      border: 2px solid rgb(200, 206, 220);
+      font-size: 15px;
+      border-radius: 4px;
+      font-weight: 400;
+      color: rgb(108, 124, 159);
+      padding: 10px 30px;
+      margin-bottom: 0px;
+    }
+    .outerWrapperPricing .innerWrapperPricing p {
+      padding-bottom: 18px;
+      font-size: 15px;
+      color: rgb(68, 68, 68);
+    }
+    .outerWrapperPricing .innerWrapperPricing ul {
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+      display: flex;
+    }
+
+    .outerWrapperPricing .innerWrapperPricing ul li {
+      width: 23%;
+      box-shadow: rgba(0, 0, 0, 0.12) 0px 0px 4px;
+      margin: 22px 0px;
+      background-color: white;
+    }
+
+    @media screen and (max-width: 1000px) {
+      .outerWrapperPricing .innerWrapperPricing ul li {
+        width: 40%;
+      }
+    }
+    @media screen and (max-width: 700px) {
+      .outerWrapperPricing .innerWrapperPricing ul li {
+        width: 100%;
+      }
+    }
+  </style>
+  <body>
+    <div class="outerWrapperPricing">
+      <div class="container">
+        <div class="innerWrapperPricing">
+          <h2>Free <span></span></h2>
+          <p>
+            Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex
+            aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos
+            quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia
+            fugiat sit in iste officiis commodi quidem hic quas.
+          </p>
+          <ul>
+            <li>
+              <div class="heading">
+                <h3>free (started 8:30)</h3>
+              </div>
+              <p>
+                <span class="dolers">$</span><span class="ammount">19</span
+                ><span class="month">/ month</span>
+              </p>
+              <p>Aida dere</p>
+              <p>Nec feugiat nisl</p>
+              <p>Nulla at volutpat dola</p>
+              <p>Pharetra massa</p>
+              <p>Massa ultricies mi</p>
+              <div class="content">
+                <a href="#">Buy Now</a>
+              </div>
+            </li>
+            <li>
+              <div class="heading">
+                <h3>Business</h3>
+              </div>
+              <p>
+                <span class="dolers">$</span><span class="ammount">19</span
+                ><span class="month">/ month</span>
+              </p>
+              <p>Aida dere</p>
+              <p>Nec feugiat nisl</p>
+              <p>Nulla at volutpat dola</p>
+              <p>Pharetra massa</p>
+              <p>Massa ultricies mi</p>
+              <div class="content">
+                <a href="#">Buy Now</a>
+              </div>
+            </li>
+            <li>
+              <div class="heading">
+                <h3>Business</h3>
+              </div>
+              <p>
+                <span class="dolers">$</span><span class="ammount">19</span
+                ><span class="month">/ month</span>
+              </p>
+              <p>Aida dere</p>
+              <p>Nec feugiat nisl</p>
+              <p>Nulla at volutpat dola</p>
+              <p>Pharetra massa</p>
+              <p>Massa ultricies mi</p>
+              <div class="content">
+                <a href="#">Buy Now</a>
+              </div>
+            </li>
+            <li>
+              <div class="heading">
+                <h3>Business</h3>
+              </div>
+              <p>
+                <span class="dolers">$</span><span class="ammount">19</span
+                ><span class="month">/ month</span>
+              </p>
+              <p>Aida dere</p>
+              <p>Nec feugiat nisl</p>
+              <p>Nulla at volutpat dola</p>
+              <p>Pharetra massa</p>
+              <p>Massa ultricies mi</p>
+              <div class="content">
+                <a href="#">Buy Now</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

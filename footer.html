@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    * {
+      border: 0;
+      margin: 0;
+      list-style: none;
+      box-sizing: border-box;
+      list-style: none;
+      padding: 0;
+      text-decoration: none;
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .container {
+      margin: 0 auto;
+      width: 100%;
+      padding: 0px 10px;
+      max-width: 1140px;
+    }
+    .outerWrapperFooter {
+      background-color: #f4f5f8;
+    }
+    .outerWrapperFooter .innerWrapperFooter {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+    }
+    .outerWrapperFooter .innerWrapperFooter .lhs p {
+      color: #414c64;
+      font-size: 14px;
+      padding-bottom: 10px;
+    }
+    .outerWrapperFooter .innerWrapperFooter .lhs p span {
+      font-weight: bold;
+      padding-left: 6px;
+    }
+
+    .outerWrapperFooter .innerWrapperFooter .lhs p a {
+      color: #ffc107;
+    }
+    @media screen and (max-width: 1000px) {
+      .outerWrapperFooter .innerWrapperFooter {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+  <body>
+    <div class="outerWrapperFooter">
+      <div class="container">
+        <div class="innerWrapperFooter">
+          <div class="lhs">
+            <p>© Copyright<span>Baker</span> . All Rights Reserved</p>
+            <p>Designed by <a href="#">BootstrapMade</a></p>
+          </div>
+
+          <div class="rhs">
+            <img src="./images/footer-1.png" alt="" />
+            <img src="./images/footer-2.png" alt="" />
+            <img src="./images/footer-3.png" alt="" />
+            <img src="./images/footer-4.png" alt="" />
+            <img src="./images/footer-5.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

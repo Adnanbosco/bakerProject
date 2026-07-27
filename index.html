@@ -1,0 +1,1858 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    * {
+      border: 0;
+      margin: 0;
+      list-style: none;
+      box-sizing: border-box;
+      padding: 0;
+      text-decoration: none;
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .container {
+      margin: 0 auto;
+      width: 100%;
+      padding: 0px 10px;
+      max-width: 1140px;
+    }
+    .outerWrapperHeader {
+      background-color: #374055e6;
+    }
+    .outerWrapperHeader .innerWrapperHeader {
+      height: 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .outerWrapperHeader ul {
+      display: flex;
+     justify-content: space-evenly  ;
+    }
+    .outerWrapperHeader ul li a:hover {
+      color: #ffc107;
+    }
+    .outerWrapperHeader ul li a {
+      color: white;
+      font-size: 14px;
+      padding: 10px;
+    }
+    .menu {
+      background-color: white;
+      padding: 10px 20px;
+      border: 2px solid gray;
+      border-radius: 20px;
+      display: none;
+    }
+
+    @media screen and (max-width: 1000px) {
+      .innerWrapperHeader {
+        display: flex;
+      }
+      .innerWrapperHeader ul {
+        display: none;
+        position: absolute;
+        top: 70px;
+        right: 10px;
+      }
+      .showMenu ul li a:hover {
+        background-color: rgba(161, 159, 159, 0.267);
+      }
+      .showMenu ul li a {
+        color: gray;
+        display: block;
+      }
+      .showMenu ul {
+        display: flex;
+        max-width: 200px;
+        background-color: white;
+        flex-direction: column;
+      }
+      .menu {
+        display: block; 
+      }
+    }
+
+    .outerWrapperBanner {
+      background-color: darkgray;
+      text-align: center;
+    }
+    .outerWrapperBanner .innerWrapperBanner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 130px 0px;
+    }
+    .outerWrapperBanner .innerWrapperBanner h1 {
+      font-weight: bold;
+      color: white;
+      padding-bottom: 20px;
+      font-size: 50px;
+    }
+    .outerWrapperBanner .innerWrapperBanner p {
+      padding-bottom: 48px;
+      font-size: 24px;
+      color: white;
+    }
+    .outerWrapperBanner .innerWrapperBanner a {
+      padding: 14px 40px;
+      font-size: 16px;
+      border: 2px solid #ffc107;
+      color: white;
+      border-radius: 50px;
+    }
+    .outerWrapperBanner .innerWrapperBanner a:hover {
+      background-color: #ffc107;
+    }
+    .outerWrapperSectinOneImages {
+      background-color: #f7f8fa;
+    }
+    .outerWrapperSectinOneImages .innerWrapperSectinOneImages ul {
+      display: flex;
+      padding: 30px 0px;
+      justify-content: space-evenly;
+    }
+    .outerWrapperSectinOneImages .innerWrapperSectinOneImages li img {
+      width: 78px;
+      filter: grayscale(100%);
+    }
+    .outerWrapperSectinOneImages .innerWrapperSectinOneImages li img:hover {
+      filter: none;
+    }
+
+    .outerWrapperVoluptatem .innerWrapperVoluptatem {
+      display: flex;
+    }
+    .outerWrapperVoluptatem .innerWrapperVoluptatem .rhs {
+      padding: 0px 20px;
+    }
+    .outerWrapperVoluptatem .innerWrapperVoluptatem .rhs ul {
+      display: flex;
+      /* padding: 20px; */
+    }
+    .outerWrapperVoluptatem .innerWrapperVoluptatem .rhs h2 {
+      color: #414c64;
+      font-size: 34px;
+      padding-bottom: 14px;
+    }
+    .outerWrapperVoluptatem .innerWrapperVoluptatem p {
+      color: #848484;
+      line-height: 22px;
+      padding-bottom: 18px;
+      font-size: 16px;
+    }
+    .outerWrapperVoluptatem .innerWrapperVoluptatem .rhs h4 {
+      padding-bottom: 10px;
+      font-size: 20px;
+      color: #444444;
+      font-weight: 700;
+    }
+
+    @media screen and (max-width: 1000px) {
+      .innerWrapperVoluptatem {
+        /* display: none; */
+        flex-direction: column;
+      }
+      .innerWrapperVoluptatem .lhs img {
+        width: 100%;
+      }
+      .outerWrapperVoluptatem .innerWrapperVoluptatem .rhs ul {
+        display: flex;
+        /* fle */
+      }
+    }
+    @media screen and (max-width: 600px) {
+      .outerWrapperVoluptatem .innerWrapperVoluptatem .rhs ul {
+        display: flex;
+        flex-direction: column;
+      }
+    }
+
+    .outerWrapperStatistics {
+      background-color: #f7f8fa;
+      padding: 40px 0px;
+    }
+    .outerWrapperStatistics .innerWrapperStatistics ul {
+      display: flex;
+      text-align: center;
+      align-items: center;
+      flex-wrap: wrap;
+      box-sizing: border-box;
+      /* justify-content: space-evenly; */
+      color: #414c64;
+    }
+    .outerWrapperStatistics .innerWrapperStatistics ul li {
+      width: 25%;
+    }
+
+    .outerWrapperStatistics .innerWrapperStatistics ul H2 {
+      font-weight: lighter;
+      font-size: 48px;
+      padding-bottom: 10px;
+    }
+    .outerWrapperStatistics .innerWrapperStatistics ul p {
+      font-size: 14px;
+      padding-bottom: 20px;
+    }
+
+    @media screen and (max-width: 1000px) {
+      .outerWrapperStatistics .innerWrapperStatistics ul {
+        display: flex;
+        /* flex-direction: column; */
+      }
+      .outerWrapperStatistics .innerWrapperStatistics ul li {
+        width: 50%;
+      }
+    }
+    .outerWrapperServices {
+      text-align: center;
+      background-color: #ffffff;
+    }
+    .outerWrapperServices .innerWrapperServices ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+    }
+    .outerWrapperServices .innerWrapperServices ul li:hover {
+      box-shadow: 0px 1px 15px 6px rgb(177 183 186 / 50%);
+    }
+    .outerWrapperServices .innerWrapperServices ul li {
+      background-color: rgba(247, 247, 247, 0.411);
+      padding: 50px 20px;
+      margin-bottom: 23px;
+      width: 30%;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+    }
+    .outerWrapperServices .innerWrapperServices ul img {
+      width: 60px;
+      margin-bottom: 16px;
+      border: 3px solid orangered;
+      border-radius: 30px;
+      border-radius: 70px;
+    }
+    .outerWrapperServices .innerWrapperServices span {
+      border: 2px solid #ffc107;
+      width: 60px;
+      /* display: block; */
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+    .outerWrapperServices .innerWrapperServices h2 {
+      padding: 54px 0px 18px 0px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 32px;
+      font-weight: bold;
+      color: #444444;
+    }
+    .outerWrapperServices .innerWrapperServices p {
+      color: #aab3c7;
+      padding-bottom: 40px;
+    }
+    .outerWrapperServices .innerWrapperServices ul a {
+      color: #444444;
+      font-size: 24px;
+    }
+    .outerWrapperServices .innerWrapperServices ul p {
+      padding-top: 20px;
+      line-height: 24px;
+      color: #444444;
+    }
+
+    @media screen and (max-width: 1000px) {
+      .outerWrapperServices .innerWrapperServices ul li {
+        width: 50%;
+      }
+    }
+    @media screen and (max-width: 700px) {
+      .outerWrapperServices .innerWrapperServices ul li {
+        width: 100%;
+      }
+    }
+    .outerWrapperAction {
+      background-color: #414c64;
+      text-align: center;
+    }
+    .outerWrapperAction .innerWrapperAction {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 60px 0px;
+    }
+    .outerWrapperAction .innerWrapperAction h3 {
+      font-weight: bold;
+      color: white;
+      padding-bottom: 18px;
+      font-size: 30px;
+    }
+    .outerWrapperAction .innerWrapperAction p {
+      padding-bottom: 22px;
+      font-size: 17px;
+      color: white;
+    }
+    .outerWrapperAction .innerWrapperAction a {
+      padding: 14px 40px;
+      font-size: 16px;
+      border: 2px solid #ffc107;
+      color: white;
+      border-radius: 50px;
+    }
+    .outerWrapperAction .innerWrapperAction a:hover {
+      background-color: #ffc107;
+    }
+    .outerWrapperTestimonials .innerWrapperTestimonials {
+      display: flex;
+      flex-direction: column;
+      /* text-align: center; */
+    }
+    .outerWrapperTestimonials .innerWrapperTestimonials h2 span {
+      border: 3px solid #ffc107;
+      width: 60px;
+      /* display: block; */
+      display: inline-block;
+      /* margin-bottom: 20px; */
+    }
+    .outerWrapperTestimonials .innerWrapperTestimonials h2 {
+      padding: 54px 0px 18px 0px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 32px;
+      font-weight: bold;
+      color: #444444;
+    }
+    .outerWrapperTestimonials .innerWrapperTestimonials p {
+      color: #aab3c7;
+      text-align: center;
+      padding-bottom: 0px;
+    }
+
+    .outerWrapperTestimonials .innerWrapperTestimonials ul {
+      background-color: white;
+      display: flex;
+      justify-content: space-evenly;
+      padding: 20px;
+    }
+    .outerWrapperTestimonials .innerWrapperTestimonials ul li {
+      text-align: left;
+      padding: 20px;
+    }
+    .outerWrapperTestimonials .innerWrapperTestimonials li img {
+      border: 6px solid white;
+      border-radius: 50%;
+      width: 100px;
+      margin-top: -20px;
+      margin-left: 20px;
+      margin-bottom: 10px;
+    }
+    .outerWrapperTestimonials .innerWrapperTestimonials li h4 {
+      font-size: 18px;
+      margin-left: 24px;
+    }
+    .outerWrapperTestimonials .innerWrapperTestimonials li p {
+      font-style: italic;
+      text-align: left;
+      background-color: #fafafc;
+      font-size: 16px;
+      line-height: 28px;
+      padding: 20px 20px 20px 40px;
+    }
+    .outerWrapperTestimonials .innerWrapperTestimonials li span {
+      border-radius: 20px;
+    }
+    .outerWrapperTestimonials .innerWrapperTestimonials .cadsSpan {
+      font-size: 40px;
+    }
+    .outerWrapperTestimonials .innerWrapperTestimonials li p:last-child {
+      padding: 0;
+      background: none;
+      margin-left: 24px;
+    }
+
+    @media screen and (max-width: 1000px) {
+      .outerWrapperTestimonials .innerWrapperTestimonials ul {
+        display: flex;
+        flex-direction: column;
+      }
+    }
+    .outerWrapperPortfolio .innerWrapperPortfolio {
+      /* display: flex; */
+      text-align: center;
+      width: 100%;
+      max-width: 1140px;
+      /* flex-direction: column; */
+      background-color: white;
+    }
+    .outerWrapperPortfolio .innerWrapperPortfolio span {
+      border: 2px solid #ffc107;
+      width: 60px;
+      /* display: block; */
+      display: inline-block;
+    }
+    .outerWrapperPortfolio .innerWrapperPortfolio h2 {
+      padding: 54px 0px 20px 0px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 32px;
+      font-weight: bold;
+      color: #444444;
+    }
+    .outerWrapperPortfolio .innerWrapperPortfolio p {
+      padding: 40px;
+    }
+    .outerWrapperPortfolio .innerWrapperPortfolio a:hover {
+      background-color: #ffc107;
+    }
+    .outerWrapperPortfolio .innerWrapperPortfolio a {
+      padding: 8px 18px;
+      font-size: 16px;
+      border: 2px solid #ffc107;
+      color: #444444;
+      background-color: #fafafc;
+      border-radius: 30px;
+
+    }
+    .outerWrapperPortfolio .innerWrapperPortfolio ul {
+        padding-top: 20px;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        display: flex;
+    }
+    .outerWrapperPortfolio .innerWrapperPortfolio ul li {
+        display: flex;
+        width: 33%;
+        flex-direction: column;
+        padding: 20px;
+        transition: width 2s, height 4s;
+        margin-bottom: 20px;
+    }
+    .outerWrapperPortfolio .innerWrapperPortfolio ul li:hover {
+        /* border: 2px solid red; */
+        width: 356px;
+  height: 300px;
+
+    }
+    
+    .outerWrapperPortfolio .innerWrapperPortfolio li .content h2{
+        padding: 0;
+        /* text-align:; */
+    }
+    .outerWrapperPortfolio .innerWrapperPortfolio li .content p{
+        /* text-align:left; */
+padding: 0;
+    }
+    .outerWrapperPortfolio .innerWrapperPortfolio li .content h3 {
+       text-align: left;
+       padding-bottom: 10px;
+    }
+            .outerWrapperPortfolio .innerWrapperPortfolio li .content {
+    padding: 20px; 
+        visibility: hidden;
+        
+        background-color: #ffc107;
+      display: flex;
+      width: 100%;
+      text-align: left;
+      margin-top: -86px;
+    }
+    
+    .outerWrapperPortfolio .innerWrapperPortfolio li:hover .content {
+        visibility: visible;
+    }
+    .outerWrapperPortfolio .innerWrapperPortfolio .content .lhs{
+        width:calc(100% - 100px);
+        /* display: flex; */
+        /* flex-direction:row; */
+}
+.outerWrapperPortfolio .innerWrapperPortfolio .content .rhs a{
+border: 0;
+padding: 0;
+
+}
+.innerWrapperPortfolio .content .rhs a{
+background-color: #ffc107;
+padding: 20px;
+border-radius: 20px;
+
+}
+.innerWrapperPortfolio .content .rhs img{
+/* background-color: #ffc107; */
+padding: 10px;
+width: 40px;
+    }
+
+    @media screen and (max-width: 1000px) {
+      .outerWrapperPortfolio .innerWrapperPortfolio ul li {
+        /* display: flex; */
+        width: 50%;
+        /* flex-direction: column; */
+      }
+    }
+
+    @media screen and (max-width: 700px) {
+      .outerWrapperPortfolio .innerWrapperPortfolio ul li {
+        width: 100%;
+      }
+    }
+    .outerWrapperTeam {
+      background-color: #f7f8fa;
+    }
+    .outerWrapperTeam .innerWrapperTeam {
+      text-align: center;
+    }
+    .outerWrapperTeam .innerWrapperTeam h2 span {
+      border: 2px solid #ffc107;
+      width: 40px;
+      display: inline-block;
+    }
+    .outerWrapperTeam .innerWrapperTeam h2 {
+      padding: 54px 0px 20px 0px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 32px;
+      font-weight: bold;
+      color: #444444;
+    }
+    .outerWrapperTeam .innerWrapperTeam h3 {
+      background-color: white;
+      color: #414c64;
+      padding-bottom: 20px;
+    }
+    .outerWrapperTeam .innerWrapperTeam p {
+      padding-bottom: 30px;
+      color: #aab3c7;
+    }
+    .outerWrapperTeam .innerWrapperTeam ul {
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+      display: flex;
+    }
+    .outerWrapperTeam .innerWrapperTeam ul li img {
+      width: 100%;
+      margin: 16px 0px;
+      /* background-color: transparent; */
+    }
+    .outerWrapperTeam .innerWrapperTeam ul li {
+      width: 22%;
+      background-color: white;
+      margin: 10px;
+    }
+    .outerWrapperTeam .innerWrapperTeam ul li .content {
+      display: flex;
+      display: none;
+      margin-bottom: 20px;
+      position: relative;
+      margin-top: -76px;
+      justify-content: space-evenly;
+    }
+    .outerWrapperTeam .innerWrapperTeam ul li:hover .content {
+      background-color: #f7f8fab0;
+      display: flex;
+      justify-content: space-around;
+    }
+
+    @media screen and (max-width: 1000px) {
+      .outerWrapperTeam .innerWrapperTeam ul li {
+        width: 40%;
+      }
+    }
+    @media screen and (max-width: 700px) {
+      .outerWrapperTeam .innerWrapperTeam ul li {
+        width: 100%;
+      }
+    }
+    .outerWrapperPricing {
+      background-color: white;
+    }
+    .outerWrapperPricing .innerWrapperPricing {
+      text-align: center;
+    }
+    .outerWrapperPricing .innerWrapperPricing h2 span {
+      border: 3px solid #ffc107;
+      width: 40px;
+      display: inline-block;
+    }
+    .outerWrapperPricing .innerWrapperPricing h2 {
+      padding: 54px 0px 20px 0px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 32px;
+      font-weight: bold;
+      color: #444444;
+    }
+    .outerWrapperPricing .innerWrapperPricing h3 {
+      background: rgb(248, 248, 248);
+      /* background-color: #ffc107; */
+      color: rgb(119, 119, 119);
+      font-weight: 500;
+      font-size: 16px;
+      padding: 20px;
+    }
+    .outerWrapperPricing .innerWrapperPricing p .dolers {
+      /* padding-bottom: 100px; */
+      /* margin-bottom: 20px; */
+      color: #ffc107;
+      /* padding-bottom: 1000%; */
+      top: -15px;
+      left: -3px;
+      position: relative;
+      vertical-align: baseline;
+      font-size: 20px;
+    }
+    .outerWrapperPricing .innerWrapperPricing p .month {
+      color: #aab3c7;
+      font-size: 19px;
+    }
+    .outerWrapperPricing .innerWrapperPricing p .ammount {
+      font-size: 36px;
+      font-weight: bold;
+      color: #ffc107;
+    }
+    .innerWrapperPricing ul li:nth-last-child(3) .content a {
+      background-color: #ffc107;
+      border: 2px solid #ffc107;
+      color: white;
+    }
+    .outerWrapperPricing .innerWrapperPricing ul li:nth-last-child(3) h3 {
+      background-color: #ffc107;
+      color: white;
+    }
+    .outerWrapperPricing .innerWrapperPricing li .heading {
+      /* position: absolute; */
+      /* border-radius: 20px 0px; */
+      margin-bottom: 20px;
+    }
+    .outerWrapperPricing .innerWrapperPricing .content a:hover {
+      background-color: white;
+    }
+    .outerWrapperPricing .innerWrapperPricing li .content {
+      /* border-radius: 20px 0px; */
+      /* position: absolute; */
+      background: rgb(248, 248, 248);
+      margin-top: 20px;
+      padding: 30px;
+    }
+
+    .outerWrapperPricing .innerWrapperPricing .content a {
+      border: 2px solid rgb(200, 206, 220);
+      font-size: 15px;
+      border-radius: 4px;
+      font-weight: 400;
+      color: rgb(108, 124, 159);
+      padding: 10px 30px;
+      margin-bottom: 0px;
+    }
+    .outerWrapperPricing .innerWrapperPricing p {
+      padding-bottom: 18px;
+      font-size: 15px;
+      color: rgb(68, 68, 68);
+    }
+    .outerWrapperPricing .innerWrapperPricing ul {
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+      display: flex;
+    }
+
+    .outerWrapperPricing .innerWrapperPricing ul li {
+      width: 23%;
+      box-shadow: rgba(0, 0, 0, 0.12) 0px 0px 4px;
+      margin: 22px 0px;
+      background-color: white;
+    }
+
+    @media screen and (max-width: 1000px) {
+      .outerWrapperPricing .innerWrapperPricing ul li {
+        width: 40%;
+      }
+    }
+    @media screen and (max-width: 700px) {
+      .outerWrapperPricing .innerWrapperPricing ul li {
+        width: 100%;
+      }
+    }
+    .outerWrapperQuestions {
+      background-color: rgb(247, 248, 250);
+    }
+    .outerWrapperQuestions .innerWrapperQuestions {
+      text-align: center;
+    }
+    .outerWrapperQuestions .innerWrapperQuestions h2 span {
+      border: 2px solid #ffc107;
+      width: 40px;
+      display: inline-block;
+    }
+    .outerWrapperQuestions .innerWrapperQuestions h2 {
+      padding: 54px 0px 20px 0px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 32px;
+      font-weight: bold;
+      color: #444444;
+    }
+    .outerWrapperQuestions {
+      background-color: white;
+    }
+    .outerWrapperQuestions .innerWrapperQuestions ul li {
+      border: 2px solid white;
+      padding: 20px 20px 20px 20px;
+      margin: 0px 9% 16px 9%;
+      text-align: left;
+    }
+    .outerWrapperQuestions .innerWrapperQuestions .d {
+      display: flex;
+      align-items: baseline;
+    }
+    .outerWrapperQuestions .innerWrapperQuestions li .lhs {
+      display: flex;
+      align-items: baseline;
+      width: 80%;
+    }
+    /* .outerWrapperQuestions .innerWrapperQuestions li .imageBlock { */
+    /* text-align: right; */
+    /* } */
+    .outerWrapperQuestions .innerWrapperQuestions li:hover .rhs img {
+      transform: scaley(-1);
+    }
+    .outerWrapperQuestions .innerWrapperQuestions li .rhs {
+      flex-direction: column;
+      text-align: right;
+      display: flex;
+      width: 20%;
+    }
+    .outerWrapperQuestions .innerWrapperQuestions .lhs img {
+      padding-right: 10px;
+    }
+    .outerWrapperQuestions .innerWrapperQuestions li:hover .lhs a {
+      color: #ffc107;
+    }
+    .outerWrapperQuestions .innerWrapperQuestions .lhs a {
+      color: #444444;
+      font-weight: 500;
+      font-size: 18px;
+    }
+    .outerWrapperQuestions .innerWrapperQuestions li:hover p {
+      display: block;
+      padding-top: 14px;
+    }
+    .outerWrapperQuestions .innerWrapperQuestions li p {
+      padding-bottom: 0px;
+      display: none;
+      color: #444444;
+      line-height: 22px;
+      font-size: 16px;
+    }
+    .outerWrapperQuestions .innerWrapperQuestions p {
+      padding-bottom: 30px;
+      /* text-align: center; */
+      color: #aab3c7;
+    }
+    .outerWrapperContact {
+      background-color: white;
+    }
+
+    .outerWrapperContact .innerWrapperContact {
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .outerWrapperContact .innerWrapperContact .b {
+      display: flex;
+    }
+    .outerWrapperContact .innerWrapperContact h2 {
+      padding: 54px 0px 20px 0px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 32px;
+      font-weight: bold;
+      color: #444444;
+    }
+    .outerWrapperContact .innerWrapperContact h2 span {
+      border: 2px solid #ffc107;
+      width: 40px;
+      display: inline-block;
+    }
+    .outerWrapperContact .innerWrapperContact p {
+      text-align: center;
+      padding-bottom: 30px;
+      color: #aab3c7;
+    }
+    .outerWrapperContact .innerWrapperContact .lhs {
+      padding: 0px 4px;
+      width: 50%;
+    }
+    .outerWrapperContact .innerWrapperContact .lhs ul {
+      display: flex;
+    }
+    .outerWrapperContact .innerWrapperContact .lhs ul li {
+      box-shadow: 0 0 20px rgb(65 76 100 / 5%);
+      padding: 20px;
+      margin: 10px;
+      width: 47%;
+    }
+    .outerWrapperContact .innerWrapperContact .lhs p {
+      padding-bottom: 8px;
+      color: #444444;
+      font-size: 14px;
+    }
+    .outerWrapperContact .innerWrapperContact .lhs img {
+      padding-bottom: 6px;
+    }
+    .outerWrapperContact .innerWrapperContact .lhs h2 {
+      color: #414c64;
+      font-size: 34px;
+      padding-bottom: 14px;
+    }
+    .outerWrapperContact .innerWrapperContact .lhs h3 {
+      padding-bottom: 16px;
+      font-size: 20px;
+      color: #777777;
+    }
+    .outerWrapperContact .innerWrapperContact .lhs .card {
+      box-shadow: 0 0 20px rgb(65 76 100 / 5%);
+      margin: 10px;
+      padding: 20px;
+    }
+    .outerWrapperContact .innerWrapperContact .lhs .card h3 {
+      padding-bottom: 16px;
+    }
+
+    .outerWrapperContact .innerWrapperContact .rhs {
+      width: 50%;
+      padding: 30px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 10px;
+      align-items: flex-start;
+      box-shadow: 0 0 20px rgb(65 76 100 / 5%);
+    }
+
+    .outerWrapperContact .innerWrapperContact .rhs textarea {
+      outline-color: #ffc107;
+    }
+    .outerWrapperContact .innerWrapperContact .rhs textarea {
+      text-align: left;
+      padding: 10px;
+      font-size: 14px;
+      border-radius: 2px;
+      margin-bottom: 20px;
+      border: 1px #aab3c7 solid;
+
+      transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+    }
+    .outerWrapperContact .innerWrapperContact .rhs input {
+      text-align: left;
+      outline-color: #ffc107;
+
+      padding: 10px;
+      font-size: 14px;
+      border-radius: 2px;
+      margin-bottom: 20px;
+      border: 1px #aab3c7 solid;
+      transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+    }
+
+    .outerWrapperContact .innerWrapperContact .rhs .w50 {
+      width: calc(50% - 10px);
+      height: 40px;
+      margin-right: 10px;
+    }
+    .outerWrapperContact .innerWrapperContact .rhs .w501 {
+      width: calc(50% - 10px);
+      height: 40px;
+      margin-left: 10px;
+    }
+    .outerWrapperContact .innerWrapperContact .rhs .w100 {
+      width: 100%;
+      height: 40px;
+    }
+    .outerWrapperContact .innerWrapperContact .rhs .textarea {
+      width: 100%;
+      min-height: 120px;
+    }
+    .outerWrapperContact .innerWrapperContact .rhs .link {
+      background-color: #ffc107;
+      color: white;
+      border-radius: 40px;
+      padding: 14px 30px;
+    }
+    .outerWrapperContact .innerWrapperContact .rhs .link:hover {
+      background-color: #ffc1079c;
+    }
+    @media screen and (max-width: 1000px) {
+      .outerWrapperContact .innerWrapperContact .b {
+        width: 100%;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+      }
+      .outerWrapperContact .innerWrapperContact .lhs {
+        width: 50%;
+      }
+      .outerWrapperContact .innerWrapperContact .rhs {
+        width: 50%;
+      }
+      .outerWrapperContact .innerWrapperContact .lhs ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .outerWrapperContact .innerWrapperContact .lhs ul li {
+        width: 100%;
+      }
+    }
+    @media screen and (max-width: 700px) {
+      .outerWrapperContact .innerWrapperContact .b {
+        width: 100%;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+      }
+    }
+    .outerWrapperFooter-1 {
+      background-color: #f4f5f8;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+      width: 100%;
+      color: #777777;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 h2 {
+      padding-bottom: 20px;
+      font-size: 17px;
+      color: #444444;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .one p {
+      font-weight: bold;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .one .w p {
+      padding-bottom: 10px;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .one .q {
+      padding-left: 4px;
+      /* border: 1px solid ; */
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .one .w {
+      padding-bottom: 34px;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 p a {
+      font-weight: normal;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 a {
+      display: flex;
+      font-size: 14px;
+      padding-bottom: 10px;
+      /* color: #777777; */
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 div {
+      padding: 0px 10px;
+      margin: 60px 0px;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .one {
+      width: 22%;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .one p {
+      display: flex;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .one .logo {
+      font-size: 28px;
+      padding-bottom: 10px;
+      font-weight: 500;
+      color: #444444;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .two {
+      width: 20%;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .two a {
+      padding-bottom: 20px;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .three {
+      width: 23%;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .three a {
+      padding-bottom: 20px;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .four {
+      width: 35%;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .four p {
+      padding-bottom: 30px;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .four .q {
+      background-color: white;
+      display: flex;
+      justify-content: right;
+      border: 1px solid #e1e4ec;
+      align-items: center;
+      border-radius: 30px;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .four .q input {
+      outline-color: #ffc107;
+      transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+      height: 36px;
+      width: 65%;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .four .q a {
+      padding: 14px 20px;
+      font-size: 16px;
+      /* border: 2px solid red; */
+      background-color: #ffc107;
+      color: white;
+      /* margin-left: 30px; */
+      border-radius: 30px;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .three a:hover {
+      color: #ffc107;
+    }
+    .outerWrapperFooter-1 .innerWrapperFooter-1 .two a:hover {
+      color: #ffc107;
+    }
+
+    @media screen and (max-width: 700px) {
+      .outerWrapperFooter-1 .innerWrapperFooter-1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .outerWrapperFooter-1 .innerWrapperFooter-1 .four {
+        width: 100%;
+      }
+      .outerWrapperFooter-1 .innerWrapperFooter-1 .one {
+        width: 100%;
+      }
+      .outerWrapperFooter-1 .innerWrapperFooter-1 .two {
+        width: 100%;
+      }
+      .outerWrapperFooter-1 .innerWrapperFooter-1 .three {
+        width: 100%;
+      }
+      .outerWrapperFooter-1 .innerWrapperFooter-1 div {
+        margin: 20px;
+      }
+    }
+    @media screen and (max-width: 1000px) {
+      .outerWrapperFooter-1 .innerWrapperFooter-1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+    .outerWrapperFooter {
+      background-color: #f4f5f8;
+    }
+    .outerWrapperFooter .innerWrapperFooter {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+    }
+    .outerWrapperFooter .innerWrapperFooter .lhs p {
+      color: #414c64;
+      font-size: 14px;
+      padding-bottom: 10px;
+    }
+    .outerWrapperFooter .innerWrapperFooter .lhs p span {
+      font-weight: bold;
+      padding-left: 6px;
+    }
+
+    .outerWrapperFooter .innerWrapperFooter .lhs p a {
+      color: #ffc107;
+    }
+    @media screen and (max-width: 1000px) {
+      .outerWrapperFooter .innerWrapperFooter {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+  <body>
+    <div class="outerWrapperHeader">
+      <div class="container">
+        <div class="innerWrapperHeader">
+          <a href="#" class="logo">
+            <img src="./images/one-day-logo.png" alt="" width="100px" />
+          </a>
+          <button onclick="addClass()" class="menu">Menu</button>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Team</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Drop Down</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function addClass() {
+        document.body.classList.add("showMenu");
+      }
+    </script>
+    <div class="outerWrapperBanner">
+      <div class="container">
+        <div class="innerWrapperBanner">
+          <h1>Welcome to Baker</h1>
+          <p>
+            We are team of talented designers making websites with Bootstrap
+          </p>
+          <a href="#">Get Started</a>
+        </div>
+      </div>
+    </div>
+    <div class="outerWrapperSectinOneImages">
+      <div class="container">
+        <div class="innerWrapperSectinOneImages">
+          <ul>
+            <li><img src="./images/one-day-logo.png" alt="image" /></li>
+            <li><img src="./images/one-day-logo-2.png" alt="image" /></li>
+            <li><img src="./images/test logo.jpg" alt="image" /></li>
+            <li><img src="./images/text-image.webp" alt="image" /></li>
+            <li><img src="./images/one-day-logo-5.png" alt="image" /></li>
+            <li><img src="./images/one-day-logo-6.png" alt="image" /></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="outerWrapperVoluptatem">
+      <div class="container">
+        <div class="innerWrapperVoluptatem">
+          <div class="lhs">
+            <img src="./images/Voluptatem-DignissimosLhs.png" alt="image" />
+          </div>
+          <div class="rhs">
+            <h2>Voluptatem dignissimos provident quasi</h2>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Duis
+              aute irure dolor in reprehenderit
+            </p>
+            <ul>
+              <li>
+                <img
+                  src="./images/Voluptatem-DignissimosUlLi--.png"
+                  alt="img"
+                />
+                <h4>Corporis voluptates sit</h4>
+                <p>
+                  Consequuntur sunt aut quasi enim aliquam quae harum pariatur
+                  laboris nisi ut aliquip
+                </p>
+              </li>
+              <li>
+                <img
+                  src="./images/Voluptatem-DignissimosUlLi--.png"
+                  alt="img"
+                />
+                <h4>Ullamco laboris nisi</h4>
+                <p>
+                  Excepteur sint occaecat cupidatat non proident, sunt in culpa
+                  qui officia deserunt
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="outerWrapperStatistics">
+      <div class="container">
+        <div class="innerWrapperStatistics">
+          <ul>
+            <li>
+              <h2>232</h2>
+              <p>Clients</p>
+            </li>
+            <li>
+              <h2>521</h2>
+              <p>Projects</p>
+            </li>
+            <li>
+              <h2>1463</h2>
+              <p>Hours Of Support</p>
+            </li>
+            <li>
+              <h2>15</h2>
+              <p>Hard Workers</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="outerWrapperServices">
+      <div class="container">
+        <div class="innerWrapperServices">
+          <h2>SERVICES<span></span></h2>
+          <p>
+            Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex
+            aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos
+            quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia
+            fugiat sit in iste officiis commodi quidem hic quas.
+          </p>
+          <ul>
+            <li>
+              <img src="./images/ServicesUlLi.png" alt="image" />
+              <a href="#">Lorem Ipsum</a>
+              <p>
+                Voluptatum deleniti atque corrupti quos dolores et quas
+                molestias excepturi
+              </p>
+            </li>
+            <li>
+              <img src="./images/ServicesUlLi.png" alt="image" />
+              <a href="#">Sed Perspiciatis</a>
+              <p>
+                Duis aute irure dolor in reprehenderit in voluptate velit esse
+                cillum dolore
+              </p>
+            </li>
+            <li>
+              <img src="./images/ServicesUlLi.png" alt="image" />
+              <a href="#">Sed Perspiciatis</a>
+              <p>
+                Duis aute irure dolor in reprehenderit in voluptate velit esse
+                cillum dolore
+              </p>
+            </li>
+            <li>
+              <img src="./images/ServicesUlLi.png" alt="image" />
+              <a href="#">Sed Perspiciatis</a>
+              <p>
+                Duis aute irure dolor in reprehenderit in voluptate velit esse
+                cillum dolore
+              </p>
+            </li>
+            <li>
+              <img src="./images/ServicesUlLi.png" alt="image" />
+              <a href="#">Sed Perspiciatis</a>
+              <p>
+                Duis aute irure dolor in reprehenderit in voluptate velit esse
+                cillum dolore
+              </p>
+            </li>
+            <li>
+              <img src="./images/ServicesUlLi.png" alt="image" />
+              <a href="#">Sed Perspiciatis</a>
+              <p>
+                Duis aute irure dolor in reprehenderit in voluptate velit esse
+                cillum dolore
+              </p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="outerWrapperAction">
+      <div class="container">
+        <div class="innerWrapperAction">
+          <h3>Call To Action</h3>
+          <p>
+            Duis aute irure dolor in reprehenderit in voluptate velit esse
+            cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+            cupidatat non proident, sunt in culpa qui officia deserunt mollit
+            anim id est laborum.
+          </p>
+          <a href="#">Call To Action</a>
+        </div>
+      </div>
+    </div>
+    <div class="outerWrapperTestimonials">
+      <div class="container">
+        <div class="innerWrapperTestimonials">
+          <h2>TESTIMONIALS<span></span></h2>
+          <p>
+            Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex
+            aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos
+            quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia
+            fugiat sit in iste officiis commodi quidem hic quas.
+          </p>
+          <ul>
+            <li>
+              <p>
+                <span class="cadsSpan">``</span>
+                Export tempor illum tamen malis malis eram quae irure esse
+                labore quem cillum quid cillum eram malis quorum velit fore eram
+                velit sunt aliqua noster fugiat irure amet legam anim culpa.
+                <span class="cadsSpan">,,</span>
+              </p>
+              <img
+                src="	https://bootstrapmade.com/demo/templates/Baker/assets/img/testimonials/testimonials-5.jpg"
+                alt="image"
+              />
+              <h4>Saul Goodman</h4>
+              <p>Ceo & Founder</p>
+            </li>
+            <li>
+              <p>
+                <span class="cadsSpan">``</span>
+                Enim nisi quem export duis labore cillum quae magna enim sint
+                quorum nulla quem veniam d uis minim tempor labore quem eram
+                duis noster aute amet eram fore quis sint minim.
+                <span class="cadsSpan">,,</span>
+              </p>
+              <img
+                src="	https://bootstrapmade.com/demo/templates/Baker/assets/img/testimonials/testimonials-5.jpg"
+                alt=""
+              />
+              <h4>Sara Wilsson</h4>
+              <p>Designer</p>
+            </li>
+            <li>
+              <p>
+                <span class="cadsSpan">``</span>
+                Quis quorum aliqua sint quem legam fore sunt eram irure ali qua
+                veniam tempor noster veniam enim culpa labore duis sunt culpa
+                nulla illum cillum fugiat legam esse veniam culpa fore nisi
+                cillum quid.
+                <span class="cadsSpan">,,</span>
+              </p>
+              <img
+                src="	https://bootstrapmade.com/demo/templates/Baker/assets/img/testimonials/testimonials-5.jpg"
+                alt=""
+              />
+              <h4>Matt Brandon</h4>
+              <p>Freelancer</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="outerWrapperPortfolio">
+      <div class="container">
+        <div class="innerWrapperPortfolio">
+          <h2>PORTFOLIO<span></span></h2>
+          <p>
+            Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex
+            aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos
+            quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia
+            fugiat sit in iste officiis commodi quidem hic quas.
+          </p>
+          <a href="#">All</a>
+          <a href="#">App</a>
+          <a href="#">Card</a>
+          <a href="#">Web</a>
+          <ul>
+            <li>
+              <img src="./images/P-2.png" alt="img" />
+              <div class="content">
+                <div class="lhs">
+                    <h3>App</h3>
+                    <p>App</p>
+                </div>
+                <div class="rhs">
+                    <a href="#">
+
+                        <img src="./images/P-1.png" alt="image" />
+                        <img src="./images/P-1.png" alt="image" />
+                    </a>
+              </div>
+            </li>
+            <li>
+              <img src="./images/P-3.png" alt="img" />
+              <div class="content">
+                <div class="lhs">
+                    <h3>App</h3>
+                    <p>App</p>
+                </div>
+                <div class="rhs">
+                    <a href="#">
+
+                        <img src="./images/P-1.png" alt="image" />
+                        <img src="./images/P-1.png" alt="image" />
+                    </a>
+
+              </div>
+            </li>
+            <li>
+              <img src="./images/P-4.png" alt="img" />
+              <div class="content">
+                <div class="lhs">
+                    <h3>App</h3>
+                    <p>App</p>
+                </div>
+                <div class="rhs">
+                    <a href="#">
+
+                        <img src="./images/P-1.png" alt="image" />
+                        <img src="./images/P-1.png" alt="image" />
+                    </a>
+
+              </div>
+            </li>
+            <li>
+              <img src="./images/P-5.png" alt="img" />
+              <div class="content">
+                <div class="lhs">
+                    <h3>App</h3>
+                    <p>App</p>
+                </div>
+                <div class="rhs">
+                    <a href="#">
+
+                        <img src="./images/P-1.png" alt="image" />
+                        <img src="./images/P-1.png" alt="image" />
+                    </a>
+
+              </div>
+            </li>
+            <li>
+              <img src="./images/P-6.png" alt="img" />
+              <div class="content">
+                <div class="lhs">
+                    <h3>App</h3>
+                    <p>App</p>
+                </div>
+                <div class="rhs">
+                    <a href="#">
+
+                        <img src="./images/P-1.png" alt="image" />
+                        <img src="./images/P-1.png" alt="image" />
+                    </a>
+
+              </div>
+            </li>
+            <li>
+              <img src="./images/P-7.png" alt="img" />
+              <div class="content">
+                <div class="lhs">
+                    <h3>App</h3>
+                    <p>App</p>
+                </div>
+                <div class="rhs">
+                    <a href="#">
+
+                        <img src="./images/P-1.png" alt="image" />
+                        <img src="./images/P-1.png" alt="image" />
+                    </a>
+
+              </div>
+            </li>
+            <li>
+              <img src="./images/P-8.png" alt="img" />
+              <div class="content">
+                <div class="lhs">
+                    <h3>App</h3>
+                    <p>App</p>
+                </div>
+                <div class="rhs">
+                    <a href="#">
+
+                        <img src="./images/P-1.png" alt="image" />
+                        <img src="./images/P-1.png" alt="image" />
+                    </a>
+
+              </div>
+            </li>
+            <li>
+              <img src="./images/P-9.png" alt="img" />
+              <div class="content">
+                <div class="lhs">
+                    <h3>App</h3>
+                    <p>App</p>
+                </div>
+                <div class="rhs">
+                    <a href="#">
+
+                        <img src="./images/P-1.png" alt="image" />
+                        <img src="./images/P-1.png" alt="image" />
+                    </a>
+
+              </div>
+            </li>
+            <li>
+              <img src="./images/PORTFOLIO.png" alt="img" />
+              <div class="content">
+                <div class="lhs">
+                    <h3>App</h3>
+                    <p>App</p>
+                </div>
+                <div class="rhs">
+                    <a href="#">
+
+                        <img src="./images/P-1.png" alt="image" />
+                        <img src="./images/P-1.png" alt="image" />
+                    </a>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="outerWrapperTeam">
+      <div class="container">
+        <div class="innerWrapperTeam">
+          <h2>TEAM <span></span></h2>
+          <p>
+            Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex
+            aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos
+            quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia
+            fugiat sit in iste officiis commodi quidem hic quas.
+          </p>
+          <ul>
+            <li>
+              <img src="./images/Team-1.png" alt="" />
+              <span class="content">
+                <a href="#"><img src="./images/T-2.png" alt="img" /></a>
+                <a href="#"><img src="./images/T-3.png" alt="img" /></a>
+                <a href="#"><img src="./images/T-4.png" alt="img" /></a>
+                <a href="#"><img src="./images/T-3.png" alt="img" /></a>
+              </span>
+              <h3>Walter White</h3>
+              <p>Chief Executive Officer</p>
+            </li>
+            <li>
+              <img src="./images/Team-1.png" alt="" />
+              <span class="content">
+                <a href="#"><img src="./images/T-2.png" alt="img" /></a>
+                <a href="#"><img src="./images/T-3.png" alt="img" /></a>
+                <a href="#"><img src="./images/T-4.png" alt="img" /></a>
+                <a href="#"><img src="./images/T-3.png" alt="img" /></a>
+              </span>
+              <h3>Walter White</h3>
+              <p>Chief Executive Officer</p>
+            </li>
+            <li>
+              <img src="./images/Team-1.png" alt="" />
+              <span class="content">
+                <a href="#"><img src="./images/T-2.png" alt="img" /></a>
+                <a href="#"><img src="./images/T-3.png" alt="img" /></a>
+                <a href="#"><img src="./images/T-4.png" alt="img" /></a>
+                <a href="#"><img src="./images/T-3.png" alt="img" /></a>
+              </span>
+              <h3>Walter White</h3>
+              <p>Chief Executive Officer</p>
+            </li>
+            <li>
+              <img src="./images/Team-1.png" alt="" />
+              <span class="content">
+                <a href="#"><img src="./images/T-2.png" alt="img" /></a>
+                <a href="#"><img src="./images/T-3.png" alt="img" /></a>
+                <a href="#"><img src="./images/T-4.png" alt="img" /></a>
+                <a href="#"><img src="./images/T-3.png" alt="img" /></a>
+              </span>
+              <h3>Walter White</h3>
+              <p>Chief Executive Officer</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="outerWrapperPricing">
+      <div class="container">
+        <div class="innerWrapperPricing">
+          <h2>Free <span></span></h2>
+          <p>
+            Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex
+            aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos
+            quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia
+            fugiat sit in iste officiis commodi quidem hic quas.
+          </p>
+          <ul>
+            <li>
+              <div class="heading">
+                <h3>free (started 8:30)</h3>
+              </div>
+              <p>
+                <span class="dolers">$</span><span class="ammount">19</span
+                ><span class="month">/ month</span>
+              </p>
+              <p>Aida dere</p>
+              <p>Nec feugiat nisl</p>
+              <p>Nulla at volutpat dola</p>
+              <p>Pharetra massa</p>
+              <p>Massa ultricies mi</p>
+              <div class="content">
+                <a href="#">Buy Now</a>
+              </div>
+            </li>
+            <li>
+              <div class="heading">
+                <h3>Business</h3>
+              </div>
+              <p>
+                <span class="dolers">$</span><span class="ammount">19</span
+                ><span class="month">/ month</span>
+              </p>
+              <p>Aida dere</p>
+              <p>Nec feugiat nisl</p>
+              <p>Nulla at volutpat dola</p>
+              <p>Pharetra massa</p>
+              <p>Massa ultricies mi</p>
+              <div class="content">
+                <a href="#">Buy Now</a>
+              </div>
+            </li>
+            <li>
+              <div class="heading">
+                <h3>Business</h3>
+              </div>
+              <p>
+                <span class="dolers">$</span><span class="ammount">19</span
+                ><span class="month">/ month</span>
+              </p>
+              <p>Aida dere</p>
+              <p>Nec feugiat nisl</p>
+              <p>Nulla at volutpat dola</p>
+              <p>Pharetra massa</p>
+              <p>Massa ultricies mi</p>
+              <div class="content">
+                <a href="#">Buy Now</a>
+              </div>
+            </li>
+            <li>
+              <div class="heading">
+                <h3>Business</h3>
+              </div>
+              <p>
+                <span class="dolers">$</span><span class="ammount">19</span
+                ><span class="month">/ month</span>
+              </p>
+              <p>Aida dere</p>
+              <p>Nec feugiat nisl</p>
+              <p>Nulla at volutpat dola</p>
+              <p>Pharetra massa</p>
+              <p>Massa ultricies mi</p>
+              <div class="content">
+                <a href="#">Buy Now</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="outerWrapperQuestions">
+      <div class="container">
+        <div class="innerWrapperQuestions">
+          <h2>FREQUENTLY ASKED QUESTIONS<span></span></h2>
+          <p>
+            Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex
+            aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos
+            quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia
+            fugiat sit in iste officiis commodi quidem hic quas.
+          </p>
+          <ul>
+            <li>
+              <div class="d">
+                <div class="lhs">
+                  <img src="./images/q-1.png" alt="img" />
+                  <a href="#"
+                    >Non consectetur a erat nam at lectus urna duis?</a
+                  >
+                </div>
+                <div class="rhs">
+                  <span class="imageBlock">
+                    <a href="#">
+                      <img src="./images/Q-2.png" alt="img" />
+                    </a>
+                    <!-- <img src="./images/T-2.png" alt="img" /> -->
+                  </span>
+                </div>
+              </div>
+              <p>
+                Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id
+                volutpat lacus laoreet non curabitur gravida. Venenatis lectus
+                magna fringilla urna porttitor rhoncus dolor purus non.
+              </p>
+            </li>
+            <li>
+              <div class="d">
+                <div class="lhs">
+                  <img src="./images/q-1.png" alt="img" />
+                  <a href="#"
+                    >Non consectetur a erat nam at lectus urna duis?</a
+                  >
+                </div>
+                <div class="rhs">
+                  <span class="imageBlock">
+                    <a href="#">
+                      <img src="./images/Q-2.png" alt="img" />
+                    </a>
+                    <!-- <img src="./images/T-2.png" alt="img" /> -->
+                  </span>
+                </div>
+              </div>
+              <p>
+                Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id
+                volutpat lacus laoreet non curabitur gravida. Venenatis lectus
+                magna fringilla urna porttitor rhoncus dolor purus non.
+              </p>
+            </li>
+            <li>
+              <div class="d">
+                <div class="lhs">
+                  <img src="./images/q-1.png" alt="img" />
+                  <a href="#"
+                    >Non consectetur a erat nam at lectus urna duis?</a
+                  >
+                </div>
+                <div class="rhs">
+                  <span class="imageBlock">
+                    <a href="#">
+                      <img src="./images/Q-2.png" alt="img" />
+                    </a>
+
+                    <!-- <img src="./images/T-2.png" alt="img" /> -->
+                  </span>
+                </div>
+              </div>
+              <p>
+                Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id
+                volutpat lacus laoreet non curabitur gravida. Venenatis lectus
+                magna fringilla urna porttitor rhoncus dolor purus non.
+              </p>
+            </li>
+            <li>
+              <div class="d">
+                <div class="lhs">
+                  <img src="./images/q-1.png" alt="img" />
+                  <a href="#"
+                    >Non consectetur a erat nam at lectus urna duis?</a
+                  >
+                </div>
+                <div class="rhs">
+                  <span class="imageBlock">
+                    <a href="#">
+                      <img src="./images/Q-2.png" alt="img" />
+                    </a>
+                    <!-- <img src="./images/T-2.png" alt="img" /> -->
+                  </span>
+                </div>
+              </div>
+              <p>
+                Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id
+                volutpat lacus laoreet non curabitur gravida. Venenatis lectus
+                magna fringilla urna porttitor rhoncus dolor purus non.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="outerWrapperContact">
+      <div class="container">
+        <div class="innerWrapperContact">
+          <div class="contact">
+            <h2>CONTACT<span></span></h2>
+            <p>
+              Magnam dolores commodi suscipit. Necessitatibus eius consequatur
+              ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam
+              quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea.
+              Quia fugiat sit in iste officiis commodi quidem hic quas.
+            </p>
+          </div>
+          <div class="b">
+            <div class="lhs">
+              <div class="card">
+                <img src="./images/C-3.png" alt="" />
+                <h3>Our Address</h3>
+                <p>A108 Adam Street, New York, NY 535022</p>
+              </div>
+              <ul>
+                <li>
+                  <img src="./images/C-2.png" alt="img" />
+                  <h3>Email Us</h3>
+                  <p>info@example.com</p>
+                  <p>contact@example.com</p>
+                </li>
+                <li>
+                  <img src="./images/C-1.png" alt="img" />
+                  <h3>Call Us</h3>
+                  <p>+1 5589 55488 55</p>
+                  <p>+1 6678 254445 41</p>
+                </li>
+              </ul>
+            </div>
+            <div class="rhs">
+              <input type="text" class="w50" placeholder="Your Name" />
+              <input type="email" placeholder="Your Email" class="w501" />
+              <input type="text" placeholder="Subjects" class="w100" />
+              <textarea placeholder="Message" class="textarea"></textarea>
+              <a href="#" class="link">Send Message</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="outerWrapperFooter-1">
+      <div class="container">
+        <div class="innerWrapperFooter-1">
+          <div class="one">
+            <a class="logo">Baker</a>
+            <a>A108 Adam Street</a>
+            <a>New York, NY 535022</a>
+            <a class="w">United States</a>
+              <p>phone: <a class="q">+1 5589 55488 55</a></p>
+              <p>Email: <a class="q">info@example.com</a></p>
+          </div>
+            
+              <div class="two">
+                <h2>Useful Links</h2>
+                  <a><img src="./images/f-1.png" alt="img">Home</a>
+                  <a><img src="./images/f-1.png" alt="img">About Us</a>
+                  <a><img src="./images/f-1.png" alt="img">Services</a>
+                  <a><img src="./images/f-1.png" alt="img">Terms of service</a>
+                  <a><img src="./images/f-1.png" alt="img">Privacy policy</a>
+              </div>
+              <div class="three">
+                <h2>Useful Links</h2>
+                  <a><img src="./images/f-1.png" alt="img">Web Design</a>
+                  <a><img src="./images/f-1.png" alt="img">Web Development</a>
+                  <a><img src="./images/f-1.png" alt="img">Product Management</a>
+                  <a><img src="./images/f-1.png" alt="img">Marketing</a>
+                  <a><img src="./images/f-1.png" alt="img">Graphic Design</a>
+              </div>
+            <div class="four">
+              <h2>Join Our Newsletter</h2>
+              <p>Tamen quem nulla quae 
+                legam multos aute sint culpa legam noster magna</p>
+                <span class="q">
+                  <input type="email" width="10px" >
+                  <a href="#">Subscribe </a>
+                </span>
+            </div>
+      </div>
+    </div>
+    <div class="outerWrapperFooter">
+      <div class="container">
+        <div class="innerWrapperFooter">
+          <div class="lhs">
+            <p>© Copyright<span>Baker</span> . All Rights Reserved</p>
+            <p>Designed by <a href="#">BootstrapMade</a></p>
+          </div>
+
+          <div class="rhs">
+            <img src="./images/footer-1.png" alt="" />
+            <img src="./images/footer-2.png" alt="" />
+            <img src="./images/footer-3.png" alt="" />
+            <img src="./images/footer-4.png" alt="" />
+            <img src="./images/footer-5.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
